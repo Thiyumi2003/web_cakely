@@ -1,0 +1,144 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    background: #f5f7fa;
+}
+.login {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e7e9ed;
+}
+
+.login-container {
+  display: flex;
+  width: 900px;
+  height: 600px;
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37); 
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  overflow: hidden;
+}
+
+.login-container .image-container {
+  width: 60%;
+  height: 100%;
+}
+
+.login-container .image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.login-container form {
+  width: 40%;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+.login-container h2{
+    font-weight: 700;
+    margin-bottom: 35px;
+    font-size: 24px;
+    margin-top: 10px;
+    color: #1e293b;
+}
+.login-container input{
+    width: 100%;
+    padding: 12px 16px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+.login-container input:focus{
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59,130,246,0.2);
+}
+.login-container p{
+    margin-top: 20px;
+    font-size: 12px;
+    color: #5d5c5c;
+    font-weight: 400
+}
+.login-container img {
+  width: 120px;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+.text-blue{
+    text-decoration: none;
+    color: #2563eb;
+    cursor: pointer;
+}
+p a:hover{
+    text-decoration: underline;
+}
+.options{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    margin: 12px 0 20px;
+    color: #475569;
+    padding-left: 10px;
+}
+.options label{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    white-space: nowrap;
+}
+.options p{
+    text-decoration: none;
+    color: #2563eb;
+    cursor: pointer;
+}
+.options a:hover{
+    text-decoration: underline;
+}
+.primary{
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    width: 100%;
+    margin-top: 20px;
+    cursor: pointer;
+}
+.primary:hover{
+    background: #1d4ed8;
+}
+.google{
+    background: white;
+    border: 1px solid #ccc;
+    padding: 12px;
+    border-radius: 8px;
+    width: 100%;
+    font-size: 13.5px;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 18px;
+    cursor: pointer;
+}
+.google:hover{
+    background: #f3f4f6;
+}
+.google-icon{
+    width: 18px;
+    height: 18px;
+}
